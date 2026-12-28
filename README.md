@@ -66,6 +66,7 @@ See:
 - `docs/WEBSITE-DESIGN-LANGUAGE.md`
 - `docs/SKILLSET-ADOPTION.md`
 - `docs/DDAUS-COLLABORATION.md`
+- `handoffs/AGENT-PROMPTS.md`
 - `docs/RELEASE-NOTES.md`
 
 The complete v0.2.0 runnable source package is supplied separately in the owner handoff ZIP. This repository currently holds the canonical product and operating documentation; source-tree integration is tracked separately and is not represented as complete here.
